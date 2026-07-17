@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Kings of the RATS",
   description: "Rest Areas & Truck Stops Bingo Game",
-  manifest: "/manifest.json",
+  manifest: "/kotr/manifest.json",
   appleWebApp: {
     capable: true,
     title: "KOTR",

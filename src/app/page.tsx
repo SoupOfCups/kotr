@@ -163,7 +163,7 @@ export default function Home() {
     <main 
       className="min-h-screen text-slate-100 flex flex-col items-center p-4 sm:p-12 font-sans overflow-x-hidden relative"
       style={{
-        backgroundImage: `url('/bg.jpg')`,
+        backgroundImage: `url('/kotr/bg.jpg')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed',
